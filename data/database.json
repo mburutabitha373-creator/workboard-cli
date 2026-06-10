@@ -3,10 +3,24 @@
         {
             "name": "Alex",
             "email": "alex@example.com"
+        }
+    ],
+    "projects": [
+        {
+            "user": "Alex",
+            "title": "CLI Tool"
+        }
+    ],
+    "tasks": [
+        {
+            "project": "CLI Tool",
+            "title": "Build storage layer",
+            "status": "Completed"
         },
         {
-            "name": "John",
-            "email": "john@example.com"
+            "project": "CLI Tool",
+            "title": "Test header",
+            "status": "Pending"
         }
     ]
 }

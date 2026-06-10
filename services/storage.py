@@ -1,20 +1,17 @@
 import json
 import os
 
-DATABASE_FILE = "data/database.json"
+DATA_FILE = "data/database.json"
 
 
 def load_data():
-    if not os.path.exists(DATABASE_FILE):
-        return {"users": []}
+    if not os.path.exists(DATA_FILE):
+        return {"users": [], "projects": [], "tasks": []}
 
-    try:
-        with open(DATABASE_FILE, "r") as file:
-            return json.load(file)
-    except (json.JSONDecodeError, FileNotFoundError):
-        return {"users": []}
+    with open(DATA_FILE, "r") as f:
+        return json.load(f)
 
 
 def save_data(data):
-    with open(DATABASE_FILE, "w") as file:
-        json.dump(data, file, indent=4)
+    with open(DATA_FILE, "w") as f:
+        json.dump(data, f, indent=4)
