@@ -1,27 +1,23 @@
-from models.user import User
-from models.project import Project
-from models.task import Task
+from services.storage import load_data, save_data
 
 
 def main():
-    user = User("Alex", "alex@example.com")
+    data = load_data()
 
-    project = Project(
-        "WorkBoard CLI",
-        "CLI Project Manager",
-        "2026-07-01"
-    )
+    if "users" not in data:
+        data["users"] = []
 
-    task = Task("Implement User Model")
+    if len(data["users"]) == 0:
+        data["users"].append(
+            {
+                "name": "Alex",
+                "email": "alex@example.com"
+            }
+        )
 
-    project.add_task(task)
-    user.add_project(project)
+        save_data(data)
 
-    print(user)
-    print(project)
-
-    for task in project.tasks:
-        print(task)
+    print(data)
 
 
 if __name__ == "__main__":
