@@ -3,12 +3,60 @@
         {
             "name": "Alex",
             "email": "alex@example.com"
+        },
+        {
+            "name": "Alex",
+            "email": "alex@example.com"
+        },
+        {
+            "name": "John",
+            "email": "john@example.com"
+        },
+        {
+            "name": "Tabby",
+            "email": "tabby@.com"
+        },
+        {
+            "name": "Serah",
+            "email": "serah@gmail.com"
+        },
+        {
+            "name": "hannah",
+            "email": "hannah@gmail.com"
+        },
+        {
+            "name": "vixy",
+            "email": "vixy@gmail.com"
+        },
+        {
+            "name": "Keiden",
+            "email": "keiden@gmail.com"
         }
     ],
     "projects": [
         {
             "user": "Alex",
             "title": "CLI Tool"
+        },
+        {
+            "user": "Alex",
+            "title": "CLI Tool"
+        },
+        {
+            "user": "Serah",
+            "title": "python"
+        },
+        {
+            "user": "Alex",
+            "title": "Inventory System"
+        },
+        {
+            "user": "John",
+            "title": "Website Redesign"
+        },
+        {
+            "user": "Keiden",
+            "title": "Student Portal"
         }
     ],
     "tasks": [
@@ -20,6 +68,51 @@
         {
             "project": "CLI Tool",
             "title": "Test header",
+            "status": "Pending"
+        },
+        {
+            "project": "Inventory System",
+            "title": "Create database",
+            "status": "Completed"
+        },
+        {
+            "project": "Inventory System",
+            "title": "Design dashboard",
+            "status": "Pending"
+        },
+        {
+            "project": "Inventory System",
+            "title": "Generate reports",
+            "status": "Pending"
+        },
+        {
+            "project": "Website Redesign",
+            "title": "Create homepage",
+            "status": "Completed"
+        },
+        {
+            "project": "Website Redesign",
+            "title": "Add contact form",
+            "status": "Pending"
+        },
+        {
+            "project": "Website Redesign",
+            "title": "Test responsiveness",
+            "status": "Pending"
+        },
+        {
+            "project": "Student Portal",
+            "title": "Create login page",
+            "status": "Completed"
+        },
+        {
+            "project": "Student Portal",
+            "title": "Implement authentication",
+            "status": "Pending"
+        },
+        {
+            "project": "Student Portal",
+            "title": "Add course registration",
             "status": "Pending"
         }
     ]
