@@ -87,7 +87,7 @@ List tasks
 python3 main.py list-tasks --project "CLI Tool"
 Complete task
 python3 main.py complete-task --project "CLI Tool" --title "Build storage layer"
-📦 Installation
+## Installation
 pip install -r requirements.txt
 Notes
 Data is stored locally in data/database.json
